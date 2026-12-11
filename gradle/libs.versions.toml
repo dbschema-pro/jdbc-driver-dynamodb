@@ -2,7 +2,7 @@
 java = "25"
 graal = "25.6.5.1"
 wisecodersCommonGradle = "38.0.0"
-wisecodersCommonJdbc = "22.0.0"
+wisecodersCommonJdbc = "23.0.0"
 
 
 [libraries]
